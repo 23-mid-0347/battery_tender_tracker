@@ -61,7 +61,7 @@ Windows Task Scheduler / Cron (Automation)
 
 📦 Installation
 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/battery_tender_tracker.git
+git clone https://github.com/23-mid-0347/battery_tender_tracker.git
 cd battery_tender_tracker
 
 2. Create a virtual environment
@@ -94,7 +94,7 @@ streamlit run dashboard/app.py
 
 Use Task Scheduler (Windows) or Cron (Linux/macOS) to run:
 
-python D:\Coding\LSM\battery_tender_tracker\runner.bat
+python path\to\your\project\battery_tender_tracker\runner.bat
 
 📁 Folder Structure
 battery_tender_tracker/
