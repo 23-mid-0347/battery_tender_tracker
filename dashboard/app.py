@@ -138,4 +138,4 @@ else:
         if filtered_df.empty:
             st.warning("No tenders to email.")
         else:
-            send_email(filtered_df, ["skullexxrr@gmail.com, poojasuresh1905@gmail.com"])  # Change email as needed and also add multiple email using " , " 
+            send_email(filtered_df, [""])  # Change email as needed and also add multiple email using " , " 

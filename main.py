@@ -37,4 +37,4 @@ print(final_df)
 new_only = final_df[final_df["status"] == "New"]
 
 # 🔽 Send email only if new tenders found
-send_email(new_only, recipient_emails=["skullexxrr@gmail.com,poojasuresh1905@gmail.com"])  # change to your email
+send_email(new_only, recipient_emails=[""])  # change to your email
