@@ -1,0 +1,2278 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0, shrink-to-fit=no">
+    
+    <link rel="shortcut icon" href="/assets/images/favicon.ico">
+    <script src="/js/jquery.min.js?v=br8Lcti4XUJS-I6IuVfZGwLH489kUlIxa1qLPKQcErg"></script>
+    <title>NTPC Tender Portal | Latest Tenders &amp; Bidding Opportunities</title>
+    <link rel="stylesheet" href="/assets/css/bootstrap.min.css?v=abfd0u0_MkacVlbWpOHqi4GQ-aEnuvy4P0UNXgM66dY" />
+    <link rel="stylesheet" href="/assets/css/font-awesome.min.css?v=gg4WnOJIJAZtmXP9S2Vhqunc1tvvZDXakF1aHWSCmXw" />
+    <link rel="stylesheet" href="/assets/css/owl.carousel.min.css?v=BiNoZ3vO_ZSV6LMg4M8ixPrKnxvARmbv65zVMHzVkaQ" />
+    <link rel="stylesheet" href="/assets/css/bootstrap-datepicker.min.css?v=nx7SjIq6Ec0mq8-0Zx5PAgGuYdcYMvpyzuPJCr7q6YI" />
+    <link rel="stylesheet" href="/assets/css/lightgallery.min.css?v=L17StzR9gFWAuelz9D9pmNDTieyml52nv-rPNRrncr0" />
+    <link rel="stylesheet" href="/assets/css/icon-moon.css?v=avjFiuFxlc5DYzzW2hzl8fUpZaBXqFaF_i6YradM71c" />
+
+    <link rel="stylesheet" href="/assets/css/custom.css?v=Rb6aDZVWj6M-e9_tNllTe0i84M5ZBvlzuBqX_-OpEQQ" />
+
+
+    <link href="/css/datatables.min.css?v=_h-wNfpwoMYkGXccLsKuL6YsYlqVE-C1g7P_m79P8qw" rel="stylesheet" /> 
+
+    <link rel="canonical" href="https://ntpctender.ntpc.co.in/"> 
+    <style>
+        li.has-sub.mega-sub {
+            position: static;
+        }
+
+        .dropdown {
+            float: left;
+            overflow: hidden;
+        }
+
+        .user-nav .dropdown {
+            overflow: initial
+        }
+
+        .dropdown .dropbtn {
+            font-size: 12px;
+            border: none;
+            outline: none;
+            color: white;
+            padding: 14px 16px;
+            background-color: inherit;
+            font: inherit;
+            margin: 0;
+        }
+
+
+
+        .dropdown-content {
+            padding: 7px 18px;
+            background: #FFF !important;
+            position: absolute;
+            width: 100% !important;
+            left: 0;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+            border-radius: 10px;
+        } 
+        .dropdown-column {
+            float: left;
+            width: 33.33%;
+            padding: 5px;
+            background: #FFF !important;
+            height: auto;
+            max-height: 800px;
+        }
+
+        #SearchTabs li > a:focus-visible {
+            border: 3px solid #000;
+        }
+
+        .more {
+            color: red;
+            cursor: pointer;
+        }
+
+        .dropdown-column a {
+            float: none;
+            font-size: 12px;
+            padding: 8px 20px;
+            color: #4c4c4c;
+            display: block;
+            text-align: left;
+            border-bottom: 1px solid #e6e6e6;
+        }
+
+
+        .dropdown-column span {
+            color: #0066ab;
+        }
+
+        ol.ULShowLess {
+            max-height: 360px;
+            overflow: auto;
+        } 
+        .dropdown-row:after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+
+        /*for mobile*/
+        .sideNav .dropdown-content {
+            padding: 7px 18px;
+            background: transparent !important;
+            position: absolute;
+            width: 100% !important;
+            left: 0;
+            box-shadow: none;
+            z-index: 1;
+            border-radius: 10px;
+        }
+
+        .sideNav .dropdown-column {
+            float: left;
+            width: 33.33%;
+            padding: 5px;
+            background: transparent !important;
+            height: auto;
+            max-height: 800px;
+        }
+
+        .sideNav ol.ULShowLess {
+            max-height: 320px;
+            overflow: auto;
+        }
+
+        .link-single > ul {
+            display: inline-flex;
+        }
+
+        .site-nav-top {
+            padding-right: 50px;
+            display: flex;
+            gap: 16px;
+            justify-content: flex-end;
+        }
+
+        .link-single.text-width {
+            color: white;
+        }
+
+        .link-single:first-child, .newsScroll > ul > li:first-child {
+            border: none;
+        }
+
+        .link-single a {
+            color: white;
+        }
+    </style>
+
+
+
+<script>var __uzdbm_1 = "c499a175-489d-4aef-b396-f3fc8b3fd303";var __uzdbm_2 = "NjA2ODE5OTUtZDZnaS00M2JkLTllZWEtZTUyNzg0NDk3NWQwJDI3LjYxLjYwLjI0Ng==";var __uzdbm_3 = "";var __uzdbm_4 = "false";var __uzdbm_5 = "";var __uzdbm_6 = "";var __uzdbm_7 = "";</script> <script>   (function (w, d, e, u, c, g, a, b) {     w["SSJSConnectorObj"] = w["SSJSConnectorObj"] || {       ss_cid: c,       domain_info: "auto",     };     w[g] = function (i, j) {       w["SSJSConnectorObj"][i] = j;     };     a = d.createElement(e);     a.async = true;     if (       navigator.userAgent.indexOf('MSIE') !== -1 ||       navigator.appVersion.indexOf('Trident/') > -1     ) {       u = u.replace("/advanced/", "/advanced/ie/");     }     a.src = u;     b = d.getElementsByTagName(e)[0];     b.parentNode.insertBefore(a, b);   })(     window, document, "script", "https://ntpctender.ntpc.co.in/18f5227b-e27b-445a-a53f-f845fbe69b40/stormcaster.js", "d6gk", "ssConf"   );   ssConf("c1", "https://ntpctender.ntpc.co.in");   ssConf("c3", "c99a4269-161c-4242-a3f0-28d44fa6ce24");   ssConf("au", "ntpctender.ntpc.co.in");   ssConf("cu", "validate.perfdrive.com, ssc"); </script></head>
+
+<body>
+    <div class="sideNav MenuTab" tabindex="-1" id="accordian">
+    </div>
+
+    <div class="modal fade" id="imageModal" tabindex="-1" role="dialog" aria-labelledby="imageModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <h5 id="imageModalLabel" class="sr-only">Image Preview</h5>
+                <div class="modal-body p-0">
+                    <img src="/assets/images/pop-up-image.jpg" class="img-fluid" alt="Sample Image">
+                </div>
+                <div class="modal-footer " style="justify-content: center;background: #ffd05e;padding-bottom: 0;border: none;">
+                    <button type="button" class="btn btn-secondary btn-sm" data-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <section class="top-header"> 
+       <div id="myMarquee" class="marquee1">
+    <div class="marquee-content" id="TMarquee"> 
+   </div>
+   </div>
+
+        <div class="top-header-inner">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-2 col-6">
+                        <div class="logo">
+
+                            <a href="/" tabindex="0"><img src="/assets/images/logo.png" alt="NTPC Logo"></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-10 col-6">
+                        <div class="site-nav-top">
+                            <i class="fa fa-window-close rightNavclose" aria-hidden="true"></i>
+                            <ul class="clearfix">
+                                <li><a href="/images/Discontinuation.jpg" target="_blank">Discontinuation of NIT publication in Newspaper</a></li>
+                                <li>
+                                    <a href="https://ntpctender.ntpc.co.in/NTPC-Approved-Sub-Vendor-List.html" target="_blank">NTPC Approved Sub Vendor List</a>
+                                    &nbsp;<img class="newgif" src="../new_img.gif" alt="New thumb" />
+                                </li>
+                                <li><a href="/Index/bannedparty_banning_policy" target="_blank">Banned Parties</a></li>
+                                        <li class="hide"><a href="/UserRegistration/Registration">Registration</a></li>
+                                        <li><a href="javascript:void(0);" data-toggle="modal" data-target="#myLoginModal">Login</a></li>
+                                <li><a href="#skipCont" id="skipBtn">Skip to Main Content</a></li>
+                            </ul>
+                            <div class="link-single text-opt">
+                                <ul>
+                                    <li>
+                                        <span role="button" tabindex="0"
+                                              title="Increase Text Size"
+                                              aria-label="Increase Text Size"
+                                              onclick="set_font_size('increase')"
+                                              onkeypress="if(event.key === 'Enter' || event.key === ' ') set_font_size('increase');">
+                                            +A
+                                        </span>
+                                    </li>
+                                    <li>
+                                        <span role="button" tabindex="0"
+                                              title="Default Text Size"
+                                              aria-label="Default Text Size"
+                                              onclick="set_font_size('')"
+                                              onkeypress="if(event.key === 'Enter' || event.key === ' ') set_font_size('');">
+                                            A
+                                        </span>
+                                    </li>
+                                    <li>
+                                        <span role="button" tabindex="0"
+                                              title="Decrease Text Size"
+                                              aria-label="Decrease Text Size"
+                                              onclick="set_font_size('decrease')"
+                                              onkeypress="if(event.key === 'Enter' || event.key === ' ') set_font_size('decrease');">
+                                            -A
+                                        </span>
+                                    </li>
+
+
+                                </ul>
+
+                            </div>
+                            <div class="link-single color-opt">
+                                <ul>
+                                    <li class="lightgray-color" tabindex="0"><span title="Default Theme" style="cursor:pointer;" class="theme-item theme-2 light"><img src="/Assets/images/color-2.png" alt="Default Theme"></span></li>
+                                    <li class="darkgray-color" tabindex="0"><span title="Default Theme" style="cursor:pointer;" class="theme-item theme-2 light"><img src="/Assets/images/color-2.png" alt="Default Theme"></span></li>
+                                    <li class="light-color" tabindex="0"> <span title="Dark Theme" style="cursor:pointer;" class="theme-item theme-1 dark"><img src="/Assets/images/color-3.png" alt="Dark Theme"></span></li>
+                                </ul>
+                            </div>
+                            <div class="link-single textWidth">
+                                <i class="fa fa-text-width"  aria-label="Text Spacing" id="text-width" tabindex="0"></i>
+                            </div>
+
+                        </div>
+                        <div class="user-nav">
+                            <ul>
+                                <li>
+                                    <div class="dropdown">
+                                        <a class="search-toggle" id="search">
+                                            <span class="icon icon-search"></span>
+                                        </a>
+                                        <div class="dropdown-menu for-search SiteSearch" id="SiteSearch" aria-labelledby="search">
+
+
+                                            <div class="search-main row keep-open">
+                                                <div class="col-md-3">
+                                                    <select id="ddlsearchtype" class="form-control">
+                                                        <option class="keep-open" value="">-- Select --</option>
+                                                        <option value="/Index/Search">Tender</option>
+                                                        <option value="/NITDetails/FutureNITs">Future NIT</option>
+                                                        <option value="/NITDetails/AwardDetails">Award Details</option>
+                                                        <option value="/Index/Archives">Archives</option>
+                                                        <option value="/Index/Announcements">Announcements</option>
+                                                    </select>
+                                                </div>
+                                                <div class="col-md-6 p-0">
+
+                                                    <input class="form-control" type="text" placeholder="search" id="searchTerm">
+                                                </div>
+                                                <div class="col-md-3">
+
+                                                    <button class="btn btn-block search-bt" id="btnsearchgloabal" type="button" name="button">Search</button>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                </li>
+                            </ul>
+                            <div class="mobClick2 ">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="mobClick">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+
+                <div class="site-nav clearfix" id="Menus">
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="gcse-searchresults"></div>
+    <div itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="description" content="Explore NTPC official tender portal for the latest tenders, vendor registration, and bidding details. Stay updated on procurement opportunities." />
+    <meta property="og:title" content="Explore NTPC official tender portal for the latest tenders, vendor registration, and bidding details. Stay updated on procurement opportunities." />
+<meta itemprop="keywords" content="Ntpc Tender Portal, Ntpc Latest Tenders, Ntpc Bidding Opportunities, Ntpc Tenders Online">
+</div>
+<meta property="og:description" content="Ntpc Tender Portal, Ntpc Latest Tenders, Ntpc Bidding Opportunities, Ntpc Tenders Online" />
+
+<meta property="og:url" content="https://ntpctender.ntpc.co.in/" /> 
+<meta property="og:image" content="https://ntpctender.ntpc.co.in/assets/images/logo.svg" />
+
+
+ 
+
+<script>
+    $(document).ready(function () {
+        function disablePrev() { window.history.forward() }
+        window.onload = disablePrev();
+        window.onpageshow = function (evt) { if (evt.persisted) disableBack() }
+    });
+
+        $(document).ready(function () {
+        $('#imageModal').modal('show');
+    });
+</script>
+<!-- Image Modal -->
+
+<h1 style="display:inline;" class="page-titleForm">Home</h1>
+<section class="hero-slide-wrap">
+    <div class="banner-news BMarquee">
+        <div class="must-read">ATTENTION</div>
+        <div class="newscarousal owl-carousel" id="BMarquee">
+        </div>
+        <!-- <div class="news-close"></div> -->
+        <div class="btnGr">
+            <ul>
+                <li class="customPrevBtn"><i class="fa fa-chevron-left" aria-hidden="true"></i></li>
+                <li class="play"><i class="fa fa-play" aria-hidden="true"></i></li>
+                <li class="stop"><i class="fa fa-pause" aria-hidden="true"></i></li>
+                <li class="customNextBtn"><i class="fa fa-chevron-right" aria-hidden="true"></i></li>
+                <li class="news-close"><i class="fa fa-times" aria-hidden="true"></i></li>
+            </ul>
+        </div>
+    </div>
+    <div class="hero-slide owl-carousel">
+        <div class="item">
+            <div class="video-background">
+                <div class="video-foreground">
+                            <video controls="controls" autoplay loop muted   style="width: 100%;">
+                            <source src="/assets/images/NTPC_banner_video.mp4" type="video/mp4" />
+                        </video>
+                </div>
+
+            </div>
+            <img src="/assets/images/banner-1.jpg" style="visibility:hidden" alt="Plant-1">
+        </div>
+            <div class="item">
+                <img src="/assets/images/Anantpur-Solar-Project.jpg" alt="Anantpur-Solar-Project">
+            </div>
+            <div class="item">
+                <img src="/assets/images/NTPC-Bhadla-Solar-Project.jpg" alt="NTPC-Bhadla-Solar-Project">
+            </div>
+            <div class="item">
+                <img src="/assets/images/NTPC-Bongaigaon-Thermal-Plant.jpg" alt="NTPC-Bongaigaon-Thermal-Plant">
+            </div>
+            <div class="item">
+                <img src="/assets/images/NTPC-Khargone-Thermal-Project.jpg" alt="NTPC-Khargone-Thermal-Project">
+            </div>
+            <div class="item">
+                <img src="/assets/images/NTPC-Koldam-Hydro-Power-Station.jpg" alt="NTPC-Koldam-Hydro-Power-Station">
+            </div>
+            <div class="item">
+                <img src="/assets/images/NTPC-Pakri-Barwadih-Conveyor-Belt.jpg" alt="NTPC-Pakri-Barwadih-Conveyor-Belt">
+            </div>
+            <div class="item">
+                <img src="/assets/images/NTPC-Rojmal-Wind-Project.jpg" alt="NTPC-Rojmal-Wind-Project">
+            </div>
+            <div class="item">
+                <img src="/assets/images/NTPC-Telangana-Thermal-Plant.jpg" alt="NTPC-Telangana-Thermal-Plant">
+            </div>
+            <div class="item">
+                <img src="/assets/images/NTPC-Vindhyachal-Thermal-Plant.jpg" alt="NTPC-Vindhyachal-Thermal-Plant">
+            </div>
+            <div class="item">
+                <img src="/assets/images/Simhadri-Solar-Project.jpg" alt="Simhadri-Solar-Project">
+            </div>
+
+    </div>
+    <div id="mute-video" class="toggle-sound">
+
+    </div>
+</section>
+
+
+<section class="search-wrap">
+    <div class="container">
+        <div class="services">
+
+            <ul id="SearchTabs"  role="listbox">
+                <li>
+                    <a href="#" role="option" tabindex="0" aria-selected="true">
+                        <div class="services-single Type TabsActive">
+                            <div class="services-single-cont">
+                                <span class="icon icon-live-tenders ActiveTabText"></span>
+                                <h3 class="ActiveTabText">Live Tenders</h3>
+                            </div>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" tabindex="0">
+                        <div class="services-single Type">
+                            <div class="services-single-cont">
+                                <span class="icon icon-tenders"></span>
+                                <h3>Global Tenders</h3>
+                            </div>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" tabindex="0">
+                        <div class="services-single Type">
+                            <div class="services-single-cont">
+                                <span class="icon icon-enlistment"></span>
+                                <h3>EOI/Enlistment</h3>
+                            </div>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="/Index/Search?Type=Closing%20Today" target="_blank" tabindex="0">
+                        <div class="services-single SearchHide Type">
+                            <div class="services-single-cont">
+                                <span class="icon icon-tender-sale-doc"></span>
+                                <h3>Tender Sale Doc Closing Today</h3>
+                            </div>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="/Index/Search?Type=Due%20for%20Today" target="_blank" tabindex="0">
+                        <div class="services-single SearchHide Type">
+                            <div class="services-single-cont">
+                                <span class="icon icon-tender-submission"></span>
+                                <h3>Tender Submission Due for Today</h3>
+                            </div>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="/Index/VendorMeet" target="_blank" tabindex="0">
+                        <div class="services-single">
+                            <div class="services-single-cont">
+                                <span class="icon icon-vendor-meets"></span>
+                                <h3>Vendor Meets/ <br /> VDPs/Exhibitions</h3>
+                            </div>
+                        </div>
+                    </a>
+                </li>
+            </ul>
+
+
+        </div>
+        <div class="search-cont">
+            <form method="post">
+                <div class="col-12  form-row " style="text-align:center">
+                    <div class="col-lg-2 col-md-2 col-sm-4 col-xs-12">
+                        <input class="inp" type="text" id="Keyword" name="Keyword" placeholder="Keywords">
+                        <a class="EnlishmentLink hide" href="https://vdc.ntpc.co.in/(S(x5qmsx11bznmykq0faqdihx0))/" target="_blank">CPC Vendor Enlishment</a>
+                    </div>
+                    <div class="col-lg-2 col-md-2 col-sm-4 col-xs-12"><input class="inp" type="text" id="NITNo" name="NITNo" placeholder="NIT No./Bid Doc No/Ref No..."></div>
+                    <div class="col-lg-2 col-md-2 col-sm-4 col-xs-12">
+                        <div class="inp-icon">
+                            <input class="inp" placeholder="From" type="text" onfocus="(this.type='date')" name="FromDate" id="FromDate" value="FromDate">
+                            <input type="hidden" name="Type" id="Type" value="Live Tenders" />
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-2 col-sm-4 col-xs-12">
+                        <div class="inp-icon">
+                            <input class="inp" placeholder="to" type="text" onclick="(this.type='date')" name="ToDate" id="ToDate" value="ToDate">
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-2 col-sm-4 col-xs-12">
+                        <select class="inp" id="Location" name="Location">
+                            <option>Location</option>
+                        <option value="56">A&amp;N Islands Solar P.V. Project</option>
+<option value="57">Anantpur Solar PV</option>
+<option value="61">Anta Gas Power Project</option>
+<option value="43">Auraiya Gas Power Project</option>
+<option value="13">Badarpur TPS</option>
+<option value="34">Barauni Thermal Power Station</option>
+<option value="32">Barh Thermal Power Plant</option>
+<option value="104">BCPP (NTPC Managed), Chhattisgarh</option>
+<option value="99">BESCL Corporate Centre</option>
+<option value="65">Bhadla Solar PV (4 X 65 MW)</option>
+<option value="77">Bhartiya Rail Bijlee Company Limited (Subsidiary)</option>
+<option value="45">Bilhaur Solar PV (140 MW)</option>
+<option value="38">Bongaigaon</option>
+<option value="85">Central Procurement Cell</option>
+<option value="106">Central Procurement Cell (Raipur CG)</option>
+<option value="10">Chatti-Bariatu Coal Mining Project</option>
+<option value="5">Coal Mining HQ-Ranchi</option>
+<option value="112">Company Secretary Department</option>
+<option value="4">Consultancy</option>
+<option value="114">Consultancy (Noida)</option>
+<option value="1">Corporate Contracts</option>
+<option value="86">Corporate Internal Audit, New Delhi</option>
+<option value="2">Corporate Materials (EOC, Scope, PMI, NETRA)</option>
+<option value="15">Dadri Gas Power Project</option>
+<option value="39">Darlipalli</option>
+<option value="11">DBF HQ</option>
+<option value="23">Devikot Solar PV Project (150MW)</option>
+<option value="7">Dulanga Coal Mining Project</option>
+<option value="28">ER1 HQ Patna</option>
+<option value="35">ERHQ-II Bhubneshwar</option>
+<option value="59">Ettayapuram Solar PV -230MW</option>
+<option value="30">Farakka Super Thermal Power Project</option>
+<option value="16">Faridabad Gas Power Project</option>
+<option value="25">Fatehgarh Solar PV Project-296MW</option>
+<option value="108">Feroz Gandhi Unchahar Thermal</option>
+<option value="87">Finance Commercial, Corporate Center, Delhi</option>
+<option value="72">Gadarwara Super Thermal Power Plant</option>
+<option value="88">Gajmara</option>
+<option value="63">Gandhar Gas Power Project</option>
+<option value="3">HR Contract Delhi</option>
+<option value="12">Hydro HQ</option>
+<option value="81">IGSTPP: Aravali Power Copany Private Limited-Jhajjar (JV)</option>
+<option value="22">Jetsar Solar PV Project (160MW)</option>
+<option value="95">JV OF NTPC Ltd and BPDB</option>
+<option value="31">Kahalgaon Super Thermal Power</option>
+<option value="76">Kanti Bijlee Utpadan Nigam Limited (Subsidiary)</option>
+<option value="62">Kawas Gas Power Project</option>
+<option value="9">Kerendari A Coal Mining Project</option>
+<option value="74">Khargone</option>
+<option value="17">Koldam Hydro Project</option>
+<option value="101">Korba (Chhattisgarh)</option>
+<option value="55">Kudgi STPP</option>
+<option value="19">Lahorinag Palahydro Project</option>
+<option value="71">Lara STPP</option>
+<option value="21">Lata Tapovan</option>
+<option value="75">Mandsaur Solar PV (5X50 MW)</option>
+<option value="54">Mangalore Super Thermal Power</option>
+<option value="70">Mauda - STPP</option>
+<option value="78">Meja Urja Nigam Private Limited (JV)</option>
+<option value="110">Muzaffarpur Thermal Power Station</option>
+<option value="80">Nabinagar Power Generating Company (P) Limited (NPGC-JV)</option>
+<option value="14">National Capital Dadri Thermal</option>
+<option value="98">NESCL - NTPC Electric Supply Company Limited</option>
+<option value="97">NHL - NTPC Hydro Ltd., Noida</option>
+<option value="26">Nokhra Solar PV Project-300MW</option>
+<option value="33">North Karanpura Thermal Power</option>
+<option value="40">NR HQ,Lucknow</option>
+<option value="89">NSPCL - Durgapur</option>
+<option value="90">NSPCL - Head Quarter</option>
+<option value="91">NSPCL - Rourkela</option>
+<option value="100">NSPCL Corporate Centre</option>
+<option value="82">NTECL: NTPC TamilNadu Energy Company Ltd.</option>
+<option value="111">NTPC EOC, Secunderabad</option>
+<option value="113">NTPC Green Energy Ltd. (NGEL)</option>
+<option value="84">NTPC-SAIL Power Company Limited (NSPCL) - Bhilai  </option>
+<option value="105">NVVNL - NTPC Vidyut Vyapar Nigam Ltd.</option>
+<option value="6">Pakri Barwadih</option>
+<option value="92">Pan Asian Renewables Pvt. Limited, (A JV of NTPC Limited, ADB &amp; Kyushu Japan)</option>
+<option value="79">Patratu Vidyut Utpadan Nigam Limited (Subsidiary)</option>
+<option value="93">Procurement Department, NOIDA</option>
+<option value="102">Procurement Department, SCOPE, New Delhi</option>
+<option value="73">Rajgarh Solar PV</option>
+<option value="52">Rajiv Gandhi CCPP</option>
+<option value="51">Ramagundam Super Thermal Power</option>
+<option value="20">Rammam Hydro Power Project</option>
+<option value="94">Renewable Energy</option>
+<option value="83">RGPPL : Ratnagiri Gas and Power Pvt. Ltd.</option>
+<option value="48">Rihand Super Thermal Power Project</option>
+<option value="66">Rojmal Wind Energy Project</option>
+<option value="96">Rupsiyabagar Khasiabara Hydro Power Project (Uttarakhand)</option>
+<option value="24">Sambhu Ki Bhurj Solar PVP250MW</option>
+<option value="53">Simhadri Thermal Power Project</option>
+<option value="47">Singrauli Super Thermal Power</option>
+<option value="69">Sipat Super Thermal Power Project</option>
+<option value="64">Solapur STPP</option>
+<option value="49">SRHQ Hyderabad</option>
+<option value="46">SSC-NR-Vindhyachal</option>
+<option value="50">T&amp;CC Office Chennai</option>
+<option value="29">T&amp;CC Office Kolkata</option>
+<option value="8">Talaipalli Coal Mining Project</option>
+<option value="36">Talcher Super Thermal Power Project</option>
+<option value="37">Talcher Thermal Power Station</option>
+<option value="42">Tanda Thermal Power Project</option>
+<option value="18">Tapovan Vishnugadhydro Project</option>
+<option value="58">Telangana</option>
+<option value="27">Tokala Solar PV Project-300MW</option>
+<option value="41">Unchahar Super Thermal Power Project</option>
+<option value="107">Vendor Development Cell (Raipur CG)</option>
+<option value="44">Vindhyachal Super Thermal Power</option>
+<option value="68">Western Region Head Quarter-II</option>
+<option value="60">WR HQ Mumbai</option>
+</select>
+                    </div>
+                    <div class="col-lg-2 col-md-2 col-sm-4 col-xs-12">
+                        <select id="ContractClassification" name="ContractClassification" class="inp">
+                        </select>
+                    </div>
+                    <div class="col-lg-12 col-md-2 col-sm-4 col-xs-12 mt-5">
+
+                        <div class="text-center"><div class="col-lg-2 col-sm-12 "><input class="search-bt" id="btnSearch" type="submit" value="Search" formtarget="_blank"></div></div>
+                    </div>
+                </div>
+            <input name="__RequestVerificationToken" type="hidden" value="CfDJ8Bwu5n5UB1ZGtXdOXS9Er6FyK467wAwYaK2R9da5yR--VGf_M05yhuUufk2PKHcCQdpB2qc9lzI9j0Z2htSD8jaA2_fQp4Uq3gBC0yXEG3DuRljGPzlXVrks10O2RRxvXED31LoYCXDTmcJPZZgqiKw" /><input type="hidden" name="__ncforminfo" value="ctr7jSbuf3W_TUxtjCHuYXl0XRtmAIWaXbHLKIUxconiyIAzNBe2UL-VTltrxE0s5iUA36ypaQmiGgQDGh2_8b9g0mfSTjBXi28A9vfzldXJvD9CTR03srBbEwjHMHoyCpuuiYqvgxHs4r4T2YapLWvJ0cXNH8EFAnghmytnST4="/></form>
+        </div>
+    </div>
+</section>
+
+<section class="gallery">
+    <div class="container">
+        <div class="gallery-main">
+            <h2>Source of NIT</h2>
+            <h4 style="color: white; font-size: 13px;">Region Wise</h4>
+            <div class="owl-carousel gallery-slide bl-services">
+                    <div class="item" data-src="/assets/images/CC.jpg">
+                        <div class="services-box">
+                            <div class="services-main">
+                                <img class="sermain-img" src="/assets/images/CC.jpg" alt="Corporate Center">
+                                <div class="srv-middle">
+                                    <i class="icofont-chart-histogram-alt mob-icon"></i>
+                                    <h3>Corporate Center</h3>
+                                </div>
+                            </div>
+                            <div class="services-over">
+                                <div class="blue-overlay">
+                                    <div class="srv-middle">
+                                        <i class="icofont-chart-histogram-alt"></i>
+                                        <h3 style="text-align: left;">Corporate Center</h3>
+                                        <p> </p>
+                                        <ol style="text-align: left;font-size:small;">
+                                            <li><a href="/Index/Search?Type=Reg&Region=1" target="_blank">Live NIT(s)</a></li>
+                                            <li><a href="/NITDetails/FutureNITs?Region=1" target="_blank">Future NIT(s)</a></li>
+                                            <li><a href="/Index/Archives?Type=Reg&Region=1" target="_blank">Archived NIT(s)</a></li>
+                                            <li><a href="/NITDetails/AwardDetails?RegionId=1" target="_blank">Award Details</a></li>
+                                            <li><a href="/Index/bannedparty_banning_policy?RegionId=1" target="_blank">Banned Vendor</a></li>
+                                            <li><a href="/Index/VendorMeet?RegionId=1" target="_blank">Events</a></li>
+
+                                        </ol>
+                                        <p></p>
+                                    </div>
+                                </div>
+                                <img src="/assets/images/CC.jpg" alt="Corporate Center" class="hr-big" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item" data-src="/assets/images/ER1.jpg">
+                        <div class="services-box">
+                            <div class="services-main">
+                                <img class="sermain-img" src="/assets/images/ER1.jpg" alt="Eastern Region-I">
+                                <div class="srv-middle">
+                                    <i class="icofont-chart-histogram-alt mob-icon"></i>
+                                    <h3>Eastern Region-I</h3>
+                                </div>
+                            </div>
+                            <div class="services-over">
+                                <div class="blue-overlay">
+                                    <div class="srv-middle">
+                                        <i class="icofont-chart-histogram-alt"></i>
+                                        <h3 style="text-align: left;">Eastern Region-I</h3>
+                                        <p> </p>
+                                        <ol style="text-align: left;font-size:small;">
+                                            <li><a href="/Index/Search?Type=Reg&Region=4" target="_blank">Live NIT(s)</a></li>
+                                            <li><a href="/NITDetails/FutureNITs?Region=4" target="_blank">Future NIT(s)</a></li>
+                                            <li><a href="/Index/Archives?Type=Reg&Region=4" target="_blank">Archived NIT(s)</a></li>
+                                            <li><a href="/NITDetails/AwardDetails?RegionId=4" target="_blank">Award Details</a></li>
+                                            <li><a href="/Index/bannedparty_banning_policy?RegionId=4" target="_blank">Banned Vendor</a></li>
+                                            <li><a href="/Index/VendorMeet?RegionId=4" target="_blank">Events</a></li>
+
+                                        </ol>
+                                        <p></p>
+                                    </div>
+                                </div>
+                                <img src="/assets/images/ER1.jpg" alt="Eastern Region-I" class="hr-big" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item" data-src="/assets/images/ER2.jpg">
+                        <div class="services-box">
+                            <div class="services-main">
+                                <img class="sermain-img" src="/assets/images/ER2.jpg" alt="Eastern Region-II">
+                                <div class="srv-middle">
+                                    <i class="icofont-chart-histogram-alt mob-icon"></i>
+                                    <h3>Eastern Region-II</h3>
+                                </div>
+                            </div>
+                            <div class="services-over">
+                                <div class="blue-overlay">
+                                    <div class="srv-middle">
+                                        <i class="icofont-chart-histogram-alt"></i>
+                                        <h3 style="text-align: left;">Eastern Region-II</h3>
+                                        <p> </p>
+                                        <ol style="text-align: left;font-size:small;">
+                                            <li><a href="/Index/Search?Type=Reg&Region=5" target="_blank">Live NIT(s)</a></li>
+                                            <li><a href="/NITDetails/FutureNITs?Region=5" target="_blank">Future NIT(s)</a></li>
+                                            <li><a href="/Index/Archives?Type=Reg&Region=5" target="_blank">Archived NIT(s)</a></li>
+                                            <li><a href="/NITDetails/AwardDetails?RegionId=5" target="_blank">Award Details</a></li>
+                                            <li><a href="/Index/bannedparty_banning_policy?RegionId=5" target="_blank">Banned Vendor</a></li>
+                                            <li><a href="/Index/VendorMeet?RegionId=5" target="_blank">Events</a></li>
+
+                                        </ol>
+                                        <p></p>
+                                    </div>
+                                </div>
+                                <img src="/assets/images/ER2.jpg" alt="Eastern Region-II" class="hr-big" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item" data-src="/assets/images/NR.jpg">
+                        <div class="services-box">
+                            <div class="services-main">
+                                <img class="sermain-img" src="/assets/images/NR.jpg" alt="Northern Region">
+                                <div class="srv-middle">
+                                    <i class="icofont-chart-histogram-alt mob-icon"></i>
+                                    <h3>Northern Region</h3>
+                                </div>
+                            </div>
+                            <div class="services-over">
+                                <div class="blue-overlay">
+                                    <div class="srv-middle">
+                                        <i class="icofont-chart-histogram-alt"></i>
+                                        <h3 style="text-align: left;">Northern Region</h3>
+                                        <p> </p>
+                                        <ol style="text-align: left;font-size:small;">
+                                            <li><a href="/Index/Search?Type=Reg&Region=6" target="_blank">Live NIT(s)</a></li>
+                                            <li><a href="/NITDetails/FutureNITs?Region=6" target="_blank">Future NIT(s)</a></li>
+                                            <li><a href="/Index/Archives?Type=Reg&Region=6" target="_blank">Archived NIT(s)</a></li>
+                                            <li><a href="/NITDetails/AwardDetails?RegionId=6" target="_blank">Award Details</a></li>
+                                            <li><a href="/Index/bannedparty_banning_policy?RegionId=6" target="_blank">Banned Vendor</a></li>
+                                            <li><a href="/Index/VendorMeet?RegionId=6" target="_blank">Events</a></li>
+
+                                        </ol>
+                                        <p></p>
+                                    </div>
+                                </div>
+                                <img src="/assets/images/NR.jpg" alt="Northern Region" class="hr-big" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item" data-src="/assets/images/SR.jpg">
+                        <div class="services-box">
+                            <div class="services-main">
+                                <img class="sermain-img" src="/assets/images/SR.jpg" alt="Southern Region">
+                                <div class="srv-middle">
+                                    <i class="icofont-chart-histogram-alt mob-icon"></i>
+                                    <h3>Southern Region</h3>
+                                </div>
+                            </div>
+                            <div class="services-over">
+                                <div class="blue-overlay">
+                                    <div class="srv-middle">
+                                        <i class="icofont-chart-histogram-alt"></i>
+                                        <h3 style="text-align: left;">Southern Region</h3>
+                                        <p> </p>
+                                        <ol style="text-align: left;font-size:small;">
+                                            <li><a href="/Index/Search?Type=Reg&Region=7" target="_blank">Live NIT(s)</a></li>
+                                            <li><a href="/NITDetails/FutureNITs?Region=7" target="_blank">Future NIT(s)</a></li>
+                                            <li><a href="/Index/Archives?Type=Reg&Region=7" target="_blank">Archived NIT(s)</a></li>
+                                            <li><a href="/NITDetails/AwardDetails?RegionId=7" target="_blank">Award Details</a></li>
+                                            <li><a href="/Index/bannedparty_banning_policy?RegionId=7" target="_blank">Banned Vendor</a></li>
+                                            <li><a href="/Index/VendorMeet?RegionId=7" target="_blank">Events</a></li>
+
+                                        </ol>
+                                        <p></p>
+                                    </div>
+                                </div>
+                                <img src="/assets/images/SR.jpg" alt="Southern Region" class="hr-big" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item" data-src="/assets/images/WR1.jpg">
+                        <div class="services-box">
+                            <div class="services-main">
+                                <img class="sermain-img" src="/assets/images/WR1.jpg" alt="Western Region-I">
+                                <div class="srv-middle">
+                                    <i class="icofont-chart-histogram-alt mob-icon"></i>
+                                    <h3>Western Region-I</h3>
+                                </div>
+                            </div>
+                            <div class="services-over">
+                                <div class="blue-overlay">
+                                    <div class="srv-middle">
+                                        <i class="icofont-chart-histogram-alt"></i>
+                                        <h3 style="text-align: left;">Western Region-I</h3>
+                                        <p> </p>
+                                        <ol style="text-align: left;font-size:small;">
+                                            <li><a href="/Index/Search?Type=Reg&Region=8" target="_blank">Live NIT(s)</a></li>
+                                            <li><a href="/NITDetails/FutureNITs?Region=8" target="_blank">Future NIT(s)</a></li>
+                                            <li><a href="/Index/Archives?Type=Reg&Region=8" target="_blank">Archived NIT(s)</a></li>
+                                            <li><a href="/NITDetails/AwardDetails?RegionId=8" target="_blank">Award Details</a></li>
+                                            <li><a href="/Index/bannedparty_banning_policy?RegionId=8" target="_blank">Banned Vendor</a></li>
+                                            <li><a href="/Index/VendorMeet?RegionId=8" target="_blank">Events</a></li>
+
+                                        </ol>
+                                        <p></p>
+                                    </div>
+                                </div>
+                                <img src="/assets/images/WR1.jpg" alt="Western Region-I" class="hr-big" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item" data-src="/assets/images/wr2.jpg">
+                        <div class="services-box">
+                            <div class="services-main">
+                                <img class="sermain-img" src="/assets/images/wr2.jpg" alt="Western Region-II">
+                                <div class="srv-middle">
+                                    <i class="icofont-chart-histogram-alt mob-icon"></i>
+                                    <h3>Western Region-II</h3>
+                                </div>
+                            </div>
+                            <div class="services-over">
+                                <div class="blue-overlay">
+                                    <div class="srv-middle">
+                                        <i class="icofont-chart-histogram-alt"></i>
+                                        <h3 style="text-align: left;">Western Region-II</h3>
+                                        <p> </p>
+                                        <ol style="text-align: left;font-size:small;">
+                                            <li><a href="/Index/Search?Type=Reg&Region=9" target="_blank">Live NIT(s)</a></li>
+                                            <li><a href="/NITDetails/FutureNITs?Region=9" target="_blank">Future NIT(s)</a></li>
+                                            <li><a href="/Index/Archives?Type=Reg&Region=9" target="_blank">Archived NIT(s)</a></li>
+                                            <li><a href="/NITDetails/AwardDetails?RegionId=9" target="_blank">Award Details</a></li>
+                                            <li><a href="/Index/bannedparty_banning_policy?RegionId=9" target="_blank">Banned Vendor</a></li>
+                                            <li><a href="/Index/VendorMeet?RegionId=9" target="_blank">Events</a></li>
+
+                                        </ol>
+                                        <p></p>
+                                    </div>
+                                </div>
+                                <img src="/assets/images/wr2.jpg" alt="Western Region-II" class="hr-big" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item" data-src="/assets/images/hydro.jpg">
+                        <div class="services-box">
+                            <div class="services-main">
+                                <img class="sermain-img" src="/assets/images/hydro.jpg" alt="DBF &amp; Hydro Region">
+                                <div class="srv-middle">
+                                    <i class="icofont-chart-histogram-alt mob-icon"></i>
+                                    <h3>DBF &amp; Hydro Region</h3>
+                                </div>
+                            </div>
+                            <div class="services-over">
+                                <div class="blue-overlay">
+                                    <div class="srv-middle">
+                                        <i class="icofont-chart-histogram-alt"></i>
+                                        <h3 style="text-align: left;">DBF &amp; Hydro Region</h3>
+                                        <p> </p>
+                                        <ol style="text-align: left;font-size:small;">
+                                            <li><a href="/Index/Search?Type=Reg&Region=3" target="_blank">Live NIT(s)</a></li>
+                                            <li><a href="/NITDetails/FutureNITs?Region=3" target="_blank">Future NIT(s)</a></li>
+                                            <li><a href="/Index/Archives?Type=Reg&Region=3" target="_blank">Archived NIT(s)</a></li>
+                                            <li><a href="/NITDetails/AwardDetails?RegionId=3" target="_blank">Award Details</a></li>
+                                            <li><a href="/Index/bannedparty_banning_policy?RegionId=3" target="_blank">Banned Vendor</a></li>
+                                            <li><a href="/Index/VendorMeet?RegionId=3" target="_blank">Events</a></li>
+
+                                        </ol>
+                                        <p></p>
+                                    </div>
+                                </div>
+                                <img src="/assets/images/hydro.jpg" alt="DBF &amp; Hydro Region" class="hr-big" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item" data-src="/assets/images/renewable.jpg">
+                        <div class="services-box">
+                            <div class="services-main">
+                                <img class="sermain-img" src="/assets/images/renewable.jpg" alt="Renewable Energy">
+                                <div class="srv-middle">
+                                    <i class="icofont-chart-histogram-alt mob-icon"></i>
+                                    <h3>Renewable Energy</h3>
+                                </div>
+                            </div>
+                            <div class="services-over">
+                                <div class="blue-overlay">
+                                    <div class="srv-middle">
+                                        <i class="icofont-chart-histogram-alt"></i>
+                                        <h3 style="text-align: left;">Renewable Energy</h3>
+                                        <p> </p>
+                                        <ol style="text-align: left;font-size:small;">
+                                            <li><a href="/Index/Search?Type=Reg&Region=10" target="_blank">Live NIT(s)</a></li>
+                                            <li><a href="/NITDetails/FutureNITs?Region=10" target="_blank">Future NIT(s)</a></li>
+                                            <li><a href="/Index/Archives?Type=Reg&Region=10" target="_blank">Archived NIT(s)</a></li>
+                                            <li><a href="/NITDetails/AwardDetails?RegionId=10" target="_blank">Award Details</a></li>
+                                            <li><a href="/Index/bannedparty_banning_policy?RegionId=10" target="_blank">Banned Vendor</a></li>
+                                            <li><a href="/Index/VendorMeet?RegionId=10" target="_blank">Events</a></li>
+
+                                        </ol>
+                                        <p></p>
+                                    </div>
+                                </div>
+                                <img src="/assets/images/renewable.jpg" alt="Renewable Energy" class="hr-big" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item" data-src="/assets/images/consultancy.jpg">
+                        <div class="services-box">
+                            <div class="services-main">
+                                <img class="sermain-img" src="/assets/images/consultancy.jpg" alt="Consultancy Wing">
+                                <div class="srv-middle">
+                                    <i class="icofont-chart-histogram-alt mob-icon"></i>
+                                    <h3>Consultancy Wing</h3>
+                                </div>
+                            </div>
+                            <div class="services-over">
+                                <div class="blue-overlay">
+                                    <div class="srv-middle">
+                                        <i class="icofont-chart-histogram-alt"></i>
+                                        <h3 style="text-align: left;">Consultancy Wing</h3>
+                                        <p> </p>
+                                        <ol style="text-align: left;font-size:small;">
+                                            <li><a href="/Index/Search?Type=Reg&Region=11" target="_blank">Live NIT(s)</a></li>
+                                            <li><a href="/NITDetails/FutureNITs?Region=11" target="_blank">Future NIT(s)</a></li>
+                                            <li><a href="/Index/Archives?Type=Reg&Region=11" target="_blank">Archived NIT(s)</a></li>
+                                            <li><a href="/NITDetails/AwardDetails?RegionId=11" target="_blank">Award Details</a></li>
+                                            <li><a href="/Index/bannedparty_banning_policy?RegionId=11" target="_blank">Banned Vendor</a></li>
+                                            <li><a href="/Index/VendorMeet?RegionId=11" target="_blank">Events</a></li>
+
+                                        </ol>
+                                        <p></p>
+                                    </div>
+                                </div>
+                                <img src="/assets/images/consultancy.jpg" alt="Consultancy Wing" class="hr-big" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item" data-src="/assets/images/coal.jpg">
+                        <div class="services-box">
+                            <div class="services-main">
+                                <img class="sermain-img" src="/assets/images/coal.jpg" alt="Coal Mining Region">
+                                <div class="srv-middle">
+                                    <i class="icofont-chart-histogram-alt mob-icon"></i>
+                                    <h3>Coal Mining Region</h3>
+                                </div>
+                            </div>
+                            <div class="services-over">
+                                <div class="blue-overlay">
+                                    <div class="srv-middle">
+                                        <i class="icofont-chart-histogram-alt"></i>
+                                        <h3 style="text-align: left;">Coal Mining Region</h3>
+                                        <p> </p>
+                                        <ol style="text-align: left;font-size:small;">
+                                            <li><a href="/Index/Search?Type=Reg&Region=2" target="_blank">Live NIT(s)</a></li>
+                                            <li><a href="/NITDetails/FutureNITs?Region=2" target="_blank">Future NIT(s)</a></li>
+                                            <li><a href="/Index/Archives?Type=Reg&Region=2" target="_blank">Archived NIT(s)</a></li>
+                                            <li><a href="/NITDetails/AwardDetails?RegionId=2" target="_blank">Award Details</a></li>
+                                            <li><a href="/Index/bannedparty_banning_policy?RegionId=2" target="_blank">Banned Vendor</a></li>
+                                            <li><a href="/Index/VendorMeet?RegionId=2" target="_blank">Events</a></li>
+
+                                        </ol>
+                                        <p></p>
+                                    </div>
+                                </div>
+                                <img src="/assets/images/coal.jpg" alt="Coal Mining Region" class="hr-big" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item" data-src="/assets/images/jvs.jpg">
+                        <div class="services-box">
+                            <div class="services-main">
+                                <img class="sermain-img" src="/assets/images/jvs.jpg" alt="JVs &amp; Subsidaries">
+                                <div class="srv-middle">
+                                    <i class="icofont-chart-histogram-alt mob-icon"></i>
+                                    <h3>JVs &amp; Subsidaries</h3>
+                                </div>
+                            </div>
+                            <div class="services-over">
+                                <div class="blue-overlay">
+                                    <div class="srv-middle">
+                                        <i class="icofont-chart-histogram-alt"></i>
+                                        <h3 style="text-align: left;">JVs &amp; Subsidaries</h3>
+                                        <p> </p>
+                                        <ol style="text-align: left;font-size:small;">
+                                            <li><a href="/Index/Search?Type=Reg&Region=12" target="_blank">Live NIT(s)</a></li>
+                                            <li><a href="/NITDetails/FutureNITs?Region=12" target="_blank">Future NIT(s)</a></li>
+                                            <li><a href="/Index/Archives?Type=Reg&Region=12" target="_blank">Archived NIT(s)</a></li>
+                                            <li><a href="/NITDetails/AwardDetails?RegionId=12" target="_blank">Award Details</a></li>
+                                            <li><a href="/Index/bannedparty_banning_policy?RegionId=12" target="_blank">Banned Vendor</a></li>
+                                            <li><a href="/Index/VendorMeet?RegionId=12" target="_blank">Events</a></li>
+
+                                        </ol>
+                                        <p></p>
+                                    </div>
+                                </div>
+                                <img src="/assets/images/jvs.jpg" alt="JVs &amp; Subsidaries" class="hr-big" />
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="search-wrap">
+    <div class="container">
+        <div class="">
+            <h4 style="color: white;font-size: 13px;margin-bottom: 5px;">Location Wise</h4>
+            <div class="form-row" style="text-align:center">
+                <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12 mb-2">
+                    <select class="inp" id="LocationId" onchange="CreateUrl()">
+                        <option>Location</option>
+                    <option value="56">A&amp;N Islands Solar P.V. Project</option>
+<option value="57">Anantpur Solar PV</option>
+<option value="61">Anta Gas Power Project</option>
+<option value="43">Auraiya Gas Power Project</option>
+<option value="13">Badarpur TPS</option>
+<option value="34">Barauni Thermal Power Station</option>
+<option value="32">Barh Thermal Power Plant</option>
+<option value="104">BCPP (NTPC Managed), Chhattisgarh</option>
+<option value="99">BESCL Corporate Centre</option>
+<option value="65">Bhadla Solar PV (4 X 65 MW)</option>
+<option value="77">Bhartiya Rail Bijlee Company Limited (Subsidiary)</option>
+<option value="45">Bilhaur Solar PV (140 MW)</option>
+<option value="38">Bongaigaon</option>
+<option value="85">Central Procurement Cell</option>
+<option value="106">Central Procurement Cell (Raipur CG)</option>
+<option value="10">Chatti-Bariatu Coal Mining Project</option>
+<option value="5">Coal Mining HQ-Ranchi</option>
+<option value="112">Company Secretary Department</option>
+<option value="4">Consultancy</option>
+<option value="114">Consultancy (Noida)</option>
+<option value="1">Corporate Contracts</option>
+<option value="86">Corporate Internal Audit, New Delhi</option>
+<option value="2">Corporate Materials (EOC, Scope, PMI, NETRA)</option>
+<option value="15">Dadri Gas Power Project</option>
+<option value="39">Darlipalli</option>
+<option value="11">DBF HQ</option>
+<option value="23">Devikot Solar PV Project (150MW)</option>
+<option value="7">Dulanga Coal Mining Project</option>
+<option value="28">ER1 HQ Patna</option>
+<option value="35">ERHQ-II Bhubneshwar</option>
+<option value="59">Ettayapuram Solar PV -230MW</option>
+<option value="30">Farakka Super Thermal Power Project</option>
+<option value="16">Faridabad Gas Power Project</option>
+<option value="25">Fatehgarh Solar PV Project-296MW</option>
+<option value="108">Feroz Gandhi Unchahar Thermal</option>
+<option value="87">Finance Commercial, Corporate Center, Delhi</option>
+<option value="72">Gadarwara Super Thermal Power Plant</option>
+<option value="88">Gajmara</option>
+<option value="63">Gandhar Gas Power Project</option>
+<option value="3">HR Contract Delhi</option>
+<option value="12">Hydro HQ</option>
+<option value="81">IGSTPP: Aravali Power Copany Private Limited-Jhajjar (JV)</option>
+<option value="22">Jetsar Solar PV Project (160MW)</option>
+<option value="95">JV OF NTPC Ltd and BPDB</option>
+<option value="31">Kahalgaon Super Thermal Power</option>
+<option value="76">Kanti Bijlee Utpadan Nigam Limited (Subsidiary)</option>
+<option value="62">Kawas Gas Power Project</option>
+<option value="9">Kerendari A Coal Mining Project</option>
+<option value="74">Khargone</option>
+<option value="17">Koldam Hydro Project</option>
+<option value="101">Korba (Chhattisgarh)</option>
+<option value="55">Kudgi STPP</option>
+<option value="19">Lahorinag Palahydro Project</option>
+<option value="71">Lara STPP</option>
+<option value="21">Lata Tapovan</option>
+<option value="75">Mandsaur Solar PV (5X50 MW)</option>
+<option value="54">Mangalore Super Thermal Power</option>
+<option value="70">Mauda - STPP</option>
+<option value="78">Meja Urja Nigam Private Limited (JV)</option>
+<option value="110">Muzaffarpur Thermal Power Station</option>
+<option value="80">Nabinagar Power Generating Company (P) Limited (NPGC-JV)</option>
+<option value="14">National Capital Dadri Thermal</option>
+<option value="98">NESCL - NTPC Electric Supply Company Limited</option>
+<option value="97">NHL - NTPC Hydro Ltd., Noida</option>
+<option value="26">Nokhra Solar PV Project-300MW</option>
+<option value="33">North Karanpura Thermal Power</option>
+<option value="40">NR HQ,Lucknow</option>
+<option value="89">NSPCL - Durgapur</option>
+<option value="90">NSPCL - Head Quarter</option>
+<option value="91">NSPCL - Rourkela</option>
+<option value="100">NSPCL Corporate Centre</option>
+<option value="82">NTECL: NTPC TamilNadu Energy Company Ltd.</option>
+<option value="111">NTPC EOC, Secunderabad</option>
+<option value="113">NTPC Green Energy Ltd. (NGEL)</option>
+<option value="84">NTPC-SAIL Power Company Limited (NSPCL) - Bhilai  </option>
+<option value="105">NVVNL - NTPC Vidyut Vyapar Nigam Ltd.</option>
+<option value="6">Pakri Barwadih</option>
+<option value="92">Pan Asian Renewables Pvt. Limited, (A JV of NTPC Limited, ADB &amp; Kyushu Japan)</option>
+<option value="79">Patratu Vidyut Utpadan Nigam Limited (Subsidiary)</option>
+<option value="93">Procurement Department, NOIDA</option>
+<option value="102">Procurement Department, SCOPE, New Delhi</option>
+<option value="73">Rajgarh Solar PV</option>
+<option value="52">Rajiv Gandhi CCPP</option>
+<option value="51">Ramagundam Super Thermal Power</option>
+<option value="20">Rammam Hydro Power Project</option>
+<option value="94">Renewable Energy</option>
+<option value="83">RGPPL : Ratnagiri Gas and Power Pvt. Ltd.</option>
+<option value="48">Rihand Super Thermal Power Project</option>
+<option value="66">Rojmal Wind Energy Project</option>
+<option value="96">Rupsiyabagar Khasiabara Hydro Power Project (Uttarakhand)</option>
+<option value="24">Sambhu Ki Bhurj Solar PVP250MW</option>
+<option value="53">Simhadri Thermal Power Project</option>
+<option value="47">Singrauli Super Thermal Power</option>
+<option value="69">Sipat Super Thermal Power Project</option>
+<option value="64">Solapur STPP</option>
+<option value="49">SRHQ Hyderabad</option>
+<option value="46">SSC-NR-Vindhyachal</option>
+<option value="50">T&amp;CC Office Chennai</option>
+<option value="29">T&amp;CC Office Kolkata</option>
+<option value="8">Talaipalli Coal Mining Project</option>
+<option value="36">Talcher Super Thermal Power Project</option>
+<option value="37">Talcher Thermal Power Station</option>
+<option value="42">Tanda Thermal Power Project</option>
+<option value="18">Tapovan Vishnugadhydro Project</option>
+<option value="58">Telangana</option>
+<option value="27">Tokala Solar PV Project-300MW</option>
+<option value="41">Unchahar Super Thermal Power Project</option>
+<option value="107">Vendor Development Cell (Raipur CG)</option>
+<option value="44">Vindhyachal Super Thermal Power</option>
+<option value="68">Western Region Head Quarter-II</option>
+<option value="60">WR HQ Mumbai</option>
+</select>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12  mb-2">
+                    <select class="inp" id="SearchType" onchange="CreateUrl()">
+                        <option value="">Search Type</option>
+                    <option value="Archived">Archived NIT(s)</option>
+<option value="Award">Award Details</option>
+<option value="Banned">Banned Vendor</option>
+<option value="Event">Events</option>
+<option value="Future">Future NIT(s)</option>
+<option value="Live">Live NIT(s)</option>
+</select>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12 mb-2">
+                    <div class="text-center">
+                        <a href="#" id="Search" class="search-bt" style="display: block; align-items: center; vertical-align: middle; line-height: 2.6;
+">Search</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="live-traders">
+    <div class="container">
+        <h2>Live Tenders</h2>
+        <div class="table-responsive theme-table">
+            <table class="table" id="HTenderTbl">
+                <thead>
+                    <tr>
+                        <th>S.NO.</th>
+                        <th style="border-right:none;">Tender/NIT Ref.</th> 
+                        <th style="max-width: 120px; border-left: none;"></th>
+                        <th>Tender Title</th>
+                        <th>NIT Applicable For</th>
+                        <th>Source Of NIT</th>
+                        <th style="width:100px;">Last Date of Tender Close</th>
+                        <th>Tender Details</th>
+                    </tr>
+                </thead>
+                <tbody id="NITHome">
+                </tbody>
+            </table>
+            <div style="float:right;">
+                <a href="/Index/Search" target="_blank" class="btn btn-sm btn-success">View More</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="classification">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="contract">
+                    <h2> Contract Classifications</h2>
+                    <ul id="Categories">
+                    </ul>
+                    <div class="contract-bg item1"></div>
+                    <div class="contract-bg item2"></div>
+                    <div class="contract-bg item3"></div>
+                    <div class="contract-bg item4"></div>
+                    <div class="contract-bg item5"></div>
+                    <div class="contract-bg item6"></div>
+                    <div class="contract-bg item7"></div>
+                    <div class="contract-bg item8"></div>
+                    <div class="contract-bg item9"></div>
+                    <div class="contract-bg item10"></div>
+                    <div class="contract-bg item11"></div>
+                    <div class="contract-bg item12"></div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="nit">
+                    <h2>NIT Summary</h2>
+                    <ul>
+                        <li>
+                            <div class="nit-single">
+                                <a href="/Index/Search" target="_blank">
+                                    <div class="nit-cont">
+                                        <span class="icon icon-live-nits"></span>
+                                        <h3>Live NITs</h3>
+                                        <h4><span class="counter">75</span></h4>
+                                    </div>
+                                </a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="nit-single">
+                                <a href="/Index/Search?Type=NewTender" target="_blank">
+                                    <div class="nit-cont">
+                                        <span class="icon icon-new-nits"></span>
+                                        <h3>New NITs</h3>
+                                        <h4><span class="counter">18</span></h4>
+                                    </div>
+                                </a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="nit-single">
+                                <a href="/Index/Search?Type=GlobalWithoutDate" target="_blank">
+                                    <div class="nit-cont">
+                                        <span class="icon icon-tenders"></span>
+                                        <h3>Global NITs</h3>
+                                        <h4><span class="counter">5</span></h4>
+                                    </div>
+                                </a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="nit-single">
+                                <a href="/Index/Search?Type=Closing%20Today" target="_blank">
+                                    <div class="nit-cont">
+                                        <span class="icon icon-document"></span>
+                                        <h3>NITs with Document <br> Sale Closing Today</h3>
+                                        <h4><span class="counter">6</span></h4>
+                                    </div>
+                                </a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="nit-single">
+                                <a href="/Index/Search?Type=Corrigendum" target="_blank">
+                                    <div class="nit-cont">
+                                        <span class="icon icon-document"></span>
+                                        <h3>NITs with <br> Corrigendum</h3>
+                                        <h4><span class="counter">10</span></h4>
+                                    </div>
+                                </a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="events">
+    <div class="container">
+        <ul class="tabs-nav clearfix">
+            <li class=""><a href="#tab-1">Upcoming Events</a></li>
+            <li class="tab-active"><a href="#tab-2">General Instructions</a></li>
+            <li class="tab-active"><a href="#tab-3">Featured Video</a></li>
+        </ul>
+        <div class="tabs-stage">
+            <div class="tab-single" id="tab-1">
+                <div class="table-responsive">
+                    <table class="table" id="UpcoimgEvents">
+                    </table>
+                </div>
+            </div>
+            <div class="tab-single" id="tab-2">
+                <div class="table-responsive">
+                    <table class="table" id="GInstructions">
+                    </table>
+                </div>
+            </div>
+            <div class="tab-single" id="tab-3">
+                <a target="_blank" href="https://www.youtube.com/channel/UCgEMsBDCFjGZqSvSIbPkWcg">
+                    <img style="width:100%;" src="/assets/images/youtubelink.png" alt="youtube link thumb" />
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="power-map">
+    <div class="container">
+        <div class="power-map-main">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="power-map-left">
+                        <div class="power-map-cont">
+                            <h2>NTPC POWER MAP</h2>
+                            <h4>Presence across the Nation</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="power-map-right">
+                        <a target="_blank" href="https://www.ntpc.co.in/power-generation">
+                            <img src="/assets/images/map.png" alt="map">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="partner">
+    <div class="container">
+        <div class="partner-main">
+            <div class="owl-carousel partner-slide">
+                <div class="item"><a target="_blank" href="https://www.digitalindia.gov.in/"><img src="/assets/images/partner-1.png" alt="Digital India"></a></div>
+                <div class="item"><a target="_blank" href="https://www.mygov.in/"><img src="/assets/images/partner-2.png" alt="My Gov"></a></div>
+                <div class="item"><a target="_blank" href="https://www.meity.gov.in/"><img src="/assets/images/partner-3.png" alt="Meity"></a></div>
+                <div class="item"><a target="_blank" href="https://www.pmindia.gov.in/en/"><img src="/assets/images/partner-4.png" alt="PMI India"></a></div>
+                <div class="item"><a target="_blank" href="https://swachhbharatmission.ddws.gov.in/"><img src="/assets/images/partner-5.png" alt="Swachh Bharat Mission"></a></div>
+                <div class="item"><a target="_blank" href="https://www.india.gov.in/"><img src="/assets/images/NPOI.jfif" alt="India Gov"></a></div>
+
+            </div>
+        </div>
+    </div>
+</section>
+<input type="hidden" id="hdId" />
+<link href="/css/toastr.min.css?v=ENFZrbVzylNbgnXx0n3I1g__2WeO47XxoPe0vkp3NC8" rel="stylesheet" />
+<script src="/js/toastr.min.js?v=8rsOhRF2RhH_AIG1Sf8YjDJsc3a_huKFE3grCkj5x6o"></script>
+<script src="/js/BackButtonDisable.js?v=Kp63Ustyz3kqqBvytAHVay6j1iY8wYegNLtkP7Pn0nE"></script>
+<script>
+    toastr.options = {
+        "closeButton": true,
+        "debug": false,
+        "newestOnTop": false,
+        "progressBar": false,
+        "positionClass": "toast-bottom-right",
+        "preventDuplicates": false,
+        "onclick": null,
+        "showDuration": "900",
+        "hideDuration": "2000",
+        "timeOut": "3000",
+        "extendedTimeOut": "2000",
+        "showEasing": "swing",
+        "hideEasing": "linear",
+        "showMethod": "fadeIn",
+        "hideMethod": "fadeOut"
+    }
+    //$("video").prop('muted', true);
+    $("#mute-video").click(function () {
+
+        if ($("video").prop('muted')) {
+            $("video").prop('muted', false);
+            $("#mute-video").addClass("playing");
+
+        }
+        else {
+            $("video").prop('muted', true);
+            $("#mute-video").removeClass("playing");
+        }
+    });
+
+
+
+    $(function () {
+
+        $('#SearchTabs a div').click(function (e) {
+
+            e.preventDefault();
+            $('#SearchTabs a div').removeClass('TabsActive');
+            $(this).addClass('TabsActive');
+            $('#SearchTabs a div').find('h3').removeClass('ActiveTabText');
+            $('#SearchTabs a div').find('span').removeClass('ActiveTabText');
+            $(this).find('h3').addClass('ActiveTabText');
+            $(this).find('span').addClass('ActiveTabText');
+            if ($(this).hasClass('SearchHide') == true) {
+                $('.search-cont').addClass('hide');
+            }
+            else {
+                $('.search-cont').removeClass('hide');
+            }
+
+            if ($('#SearchTabs a div').find('h3').hasClass('ActiveTabText')) {
+                if ($(this).text().replace(/\s/g, '') == 'EOI/Enlistment') {
+                    $('.EnlishmentLink').removeClass('hide');
+                }
+                else {
+                    $('.EnlishmentLink').addClass('hide');
+                }
+            }
+
+        });
+        GetCatH();
+        GetLH();
+        GetNH();
+        GetEvents();
+        GetContractClassification();
+        $('.Type').click(function () {
+            $('#Type').val($('#SearchTabs .TabsActive h3').text());
+        });
+    });
+    function CreateUrl() {
+        var Location = $('#LocationId').val();
+        var Type = $('#SearchType').val();
+        var search = $('#Search');
+
+        if (Location != '') {
+            if (Type != '') {
+                switch (Type) {
+                    case "Live":
+                        search.attr("href", `/Index/Search?Type=Loc&Location=` + Location);
+                        search.attr("target", `_blank`);
+                        break;
+                    case "Future":
+                        search.attr("href", `/NITDetails/FutureNITs?Type=Loc&Location=` + Location);
+                        search.attr("target", `_blank`);
+                        break;
+                    case "Archived":
+                        search.attr("href", `/Index/Archives?Type=Loc&Location=` + Location);
+                        search.attr("target", `_blank`);
+                        break;
+                    case "Award":
+                        search.attr("href", `/NITDetails/AwardDetails?Type=Loc&Location=` + Location);
+                        search.attr("target", `_blank`);
+                        break;
+                    case "Banned":
+                        search.attr("href", `/Index/bannedparty_banning_policy?Location=` + Location);
+                        search.attr("target", `_blank`);
+                        break;
+                    case "Event":
+                        search.attr("href", `/Index/VendorMeet?Location=` + Location);
+                        search.attr("target", `_blank`);
+                        break;
+                }
+            }
+            else {
+                search.attr("href", "#");
+                search.removeAttr("target");
+            }
+        }
+        else {
+            search.attr("href", "#");
+            search.removeAttr("target");
+        }
+    }
+</script>
+
+
+
+
+
+
+
+    <section class="footer-link">
+        <div class="container">
+            <div class="footer-link-main">
+                <div class="row align-items-center">
+                    <div class="col-lg-10">
+                        <div class="foot-nav">
+                            <ul>
+                                <li><a href="/Index/ContactUs">Contact Us</a></li>
+                                <li><a href="/Index/Help">Help</a></li>
+                                <li><a href="/Index/Contents/FAQ" target="_blank">FAQ</a></li>
+                                <li><a href="/Index/CopyrightPolicy" target="_blank">Copyright Policy</a></li>
+                                <li><a href="/Index/CMAPPolicy" target="_blank">(CMAP) Policy</a></li>
+                                <li><a href="/Index/CAPPolicy" target="_blank">(CAP) Policy</a></li>
+                                <li><a href="/Index/CRPPolicy" target="_blank">(CRP) Policy</a></li>
+                                <li><a href="/Index/HyperlinkingPolicy" target="_blank">Hyperlinking Policy</a></li>
+                                <li><a href="/Index/SecurityPolicy" target="_blank">Security Policy</a></li>
+                                <li><a href="/Index/TermsandConditions" target="_blank">Terms & Conditions</a></li>
+                                <li><a href="/Index/Feedback" target="_blank">Feedback</a></li>
+                                <li><a href="https://www.ntpc.co.in/privacy-policy" target="_blank">Privacy Policy</a></li>
+                                <li><a href="/Index/SiteMap" target="_blank">Sitemap</a></li>
+                                <li><a href="/Index/Disclaimer" target="_blank">Disclaimer</a></li>
+                                <li><a href="/images/Discontinuation.jpg" target="_blank">Discontinuation of NIT <br> publication in Newspaper</a></li>
+                            </ul>
+                            <p class="link-last"><a href="#">Discontinuation of NIT publication in Newspaper</a></p>
+                        </div>
+                    </div>
+                    <div class="col-lg-2">
+                        <div class="footer-social">
+                            <ul>
+                                <li><a href="https://in.linkedin.com/company/ntpc" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+                                <li><a href="https://twitter.com/ntpclimited?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                                <li><a href="https://www.facebook.com/ntpc1/" target="_blank"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                                <li><a href="https://www.youtube.com/channel/UCgEMsBDCFjGZqSvSIbPkWcg" target="_blank"><i class="fa fa-youtube-play" aria-hidden="true"></i></a></li>
+                                <li><a href="https://www.instagram.com/ntpclimited/" target="_blank"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="footer-link-main">
+                <p class="text-left"><strong>Note:</strong> Content on this website is published and managed by <strong>NTPC Limited</strong>.</p>
+
+                <p>For any queries regarding this website, please contact the Owner and Web Information Manager, <strong>Mr. Manjeet Kumar Sinha (AGM-IT)</strong>, Public Relations & Corporate Communications Department.</p>
+            </div>
+        </div>
+    </section>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-4">
+                    <h3>Get ntpctender.com</h3>
+                    <h4>on your iPhone iPad or Android device</h4>
+                </div>
+                <div class="col-lg-3">
+                    <div class="app-icon">
+                        <a href="https://mapp.ntpc.co.in"><img src="/assets/images/app-store.png" alt="app-store"></a>
+                        <a href="https://mapp.ntpc.co.in"><img src="/assets/images/play.png" alt="play-store"></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <div class="footer-count">
+                                <span style="display:flex">Last updated on </span>
+                                <span style="display:flex" id="GetUpdateDate">No date available</span>
+
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <div class="footer-count">
+                        <span>9684179</span>
+                        <h4>Visitor Counter</h4>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="copy-txt">
+                        <h4>1975-<span id="LastYear"></span> NTPC Limited</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- The Modal -->
+    <div class="modal" id="myLoginModal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header" style="background-color:#0066ab;color:white;">
+                    Login
+                    <button type="button" class="close btnclose" style="color: white;" data-dismiss="modal">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <nav>
+                        <div class="nav nav-tabs TabsLinks" style="justify-content: center"; id="nav-tab" role="tablist">
+                            <a class="HeadNavTab nav-item nav-link active" id="nav-home-tab" data-toggle="tab" href="#nav-home" role="tab" aria-controls="nav-home" aria-selected="true" style="display: none";>Vendor</a>
+                            <a class="nav-item nav-link" id="nav-profile-tab" data-toggle="tab" href="#nav-profile" role="tab" aria-controls="nav-profile" aria-selected="false">NTPC</a>
+                        </div>
+                    </nav>
+                    <div class="tab-content" id="nav-tabContent">
+                        <div class="tab-pane fade" id="nav-home" role="tabpanel" aria-labelledby="nav-home-tab">
+                            <div>
+                                
+<h3 class="page-titleForm">P Login</h3>
+<div class="LoginBox">
+    <form method="Post">
+        
+
+        <div class="overlays" style="display:none;">
+            <div id="loader">
+                <img src="/images/loader.gif" alt="Loading..." />
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label class="control-label">User Name</label>
+            <input id="txtUserName" class="form-control" />
+            <span id="WUserName" class="text-danger"></span>
+        </div>
+        <div class="form-group">
+            <label class="control-label">Password</label>
+            <div style="display: -webkit-box;">
+                <input id="txtPassword" type="password" class="form-control" />
+                <i class="fa fa-eye" style="margin: 10px;" onclick="ShowPassU();"></i>
+                <span id="WPassword" class="text-danger"></span>
+            </div>
+        </div>
+
+        <div class="form-group vcaptcha" >
+            <div class="input-group-prepend" style="justify-content: space-between; margin-bottom: 30px;background:#d3d3d3;" >
+                <img id="img-captcha" class="captchaalpha" src="/Account/OnGetCaptchaImage?1749554460277" alt="Captcha Image" />
+                <button type="button" id="play">🔊</button>
+                <input type="button" id="captchaRefresh" value="Reload">
+            </div>
+
+            <div class="input-group-append" title="Reresh Captcha" data-toggle="tooltip" data-placement="top" >
+                <input type="text" class="form-control" id="input" placeholder="Enter CAPTCHA">
+            </div>
+        </div>
+
+
+        <div class="form-group otpSection" style="display:none;">
+            <label class="control-label">Enter OTP</label>
+            <input type="text" id="TxtAdminOtp" maxlength="6" class="form-control" placeholder="One-Time Password" />
+        </div>
+
+        <div class="form-group">
+            <input type="hidden" id="f1" value="7061737323313233" />
+            <input type="hidden" id="f2" value="7061737323313233" />
+            <input type="submit" value="Login" class="btn btn-info LoginBtns" id="btnUserLogin" />
+            <span style="float:right;font-size:small;"><a href="/userRegistration/Registration" rel="noopener noreferrer">New User? Register Here</a></span>
+        </div> 
+    <input name="__RequestVerificationToken" type="hidden" value="CfDJ8Bwu5n5UB1ZGtXdOXS9Er6FyK467wAwYaK2R9da5yR--VGf_M05yhuUufk2PKHcCQdpB2qc9lzI9j0Z2htSD8jaA2_fQp4Uq3gBC0yXEG3DuRljGPzlXVrks10O2RRxvXED31LoYCXDTmcJPZZgqiKw" /><input type="hidden" name="__ncforminfo" value="ctr7jSbuf3W_TUxtjCHuYXl0XRtmAIWaXbHLKIUxcokYi3VdgM9ORxNEbitHA5U_mutBL8UpTXuuXVwHj5pyyekdVqUT9MlbwCA-DlNXSCU="/></form>  
+</div>
+
+
+<script>
+    $(document).ready(function () {
+         $('#captchaRefresh').on('click', function () {
+            var $captchaImage = $('#img-captcha');
+            $captchaImage.attr('src', '/Account/OnGetCaptchaImage?' + new Date().getTime());
+        });
+
+         $('#captchaRefresh , #nav-home-tab').click(() => {
+                 var $captchaImage = $('#img-captcha');
+            $captchaImage.attr('src', '/Account/OnGetCaptchaImage?' + new Date().getTime());
+            });
+
+           $('#play').click(() => {
+            $.getJSON('/Account/OnGetCaptchaCode', function (data) {
+            if (data.code) {
+                const textToSpeak = data.code.split('').join(' ');
+                speechSynthesis.speak(new SpeechSynthesisUtterance(textToSpeak));
+                  }
+                });
+            }); 
+
+
+        $("#btnUserLogin").click(function (e) {
+            e.preventDefault();
+            console.log("Login button clicked");
+
+            $("#WUserName, #WPassword").text("");
+
+            var UserName = $("#txtUserName").val().trim();
+            var Password = $("#txtPassword").val().trim();
+           var CaptchaCode = $("#input").val().trim();
+
+            if (Password && !Password.startsWith('U2F')) {
+                var key = CryptoJS.enc.Utf8.parse($('#f1').val());
+                var iv = CryptoJS.enc.Utf8.parse($('#f2').val());
+                var encrypted = CryptoJS.AES.encrypt(CryptoJS.enc.Utf8.parse(Password), key, {
+                    keySize: 128 / 8,
+                    iv: iv,
+                    mode: CryptoJS.mode.CBC,
+                    padding: CryptoJS.pad.Pkcs7
+                });
+
+                Password = encrypted.toString();
+            }
+
+            if ($(".VenotpSection").is(":visible")) {
+                var otp = $("#TxtVenOtp").val();
+                if (!otp) {
+                    alert('OTP is required');
+                    return;
+                }
+
+                $.ajax({
+                    url: "/Account/VerifyVendorOtp",
+                    type: "POST",
+                    data: { otp: otp },
+                    success: function (response) {
+                        if (!response.success) {
+                            alert('Invalid OTP/Expired');
+                        } else if (response.indexOf("/") !== -1) {
+                            window.location.replace(response);
+                        } else {
+                            alert(response);
+                        }
+                    },
+                    error: function (xhr, status, error) {
+                        alert("Error verifying OTP: " + error);
+                    }
+                });
+            } else {
+               if (!UserName || !Password || !CaptchaCode ) {
+                    alert('All fields including CAPTCHA are required');
+                    return;
+                }
+
+                $.ajax({
+                    url: "/Account/Login",
+                    type: "POST",
+                    data: {
+                       UserName: UserName,
+                        Password: Password,
+                        CaptchaCode: CaptchaCode
+                    },
+                    beforeSend: function () {
+                        $(".overlays").show();
+                    },
+                    success: function (response) {
+                        if (response === "OTP_SENT") {
+                            alert('OTP sent on registered Mobile No. and Email ID');
+                            $(".VenotpSection").show();
+                            $("#txtUserName").prop("disabled", true);
+                            $("#txtPassword").prop("disabled", true);
+                            $(".vcaptcha").hide();
+                            $(".otpSection").show();
+                        } else {
+                            alert(response);
+                        }
+                    },
+                    error: function (xhr, status, error) {
+                        alert("An error occurred: " + error);
+                    },
+                    complete: function () {
+                        $(".overlays").hide();
+                    }
+                });
+            }
+        });
+    });
+
+    function ShowPassU() {
+        var passField = $('#txtPassword');
+        var type = passField.attr('type') === 'password' ? 'text' : 'password';
+        passField.attr('type', type);
+    }
+</script>
+
+
+
+                            </div>
+                        </div>
+                        <div class="tab-pane fade show active" id="nav-profile" role="tabpanel" aria-labelledby="nav-profile-tab">
+                            <div>
+                                
+<h3 class="page-titleForm">PAdmin Login</h3>
+<div class="LoginBox">
+    <form id="AdminLoginForm">
+        <input name="__RequestVerificationToken" type="hidden" value="CfDJ8Bwu5n5UB1ZGtXdOXS9Er6FyK467wAwYaK2R9da5yR--VGf_M05yhuUufk2PKHcCQdpB2qc9lzI9j0Z2htSD8jaA2_fQp4Uq3gBC0yXEG3DuRljGPzlXVrks10O2RRxvXED31LoYCXDTmcJPZZgqiKw" />
+
+        <div class="overlays" style="display:none;">
+            <div class="loader" style="width:80px">
+                <img src="/images/loader.gif" alt="Loading..." />
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label class="control-label">User Name</label>
+            <input type="text" id="txtemailOrMobile" class="form-control" placeholder="User ID" autocomplete="off" />
+            <span class="text-danger"></span>
+        </div>
+        <div class="form-group">
+            <label class="control-label">Password</label>
+            <div style="display: -webkit-box;">
+                <input type="password" id="TxtPass" class="form-control" placeholder="Password" autocomplete="off" />
+                <i class="fa fa-eye" style="margin: 10px;" onclick="ShowPassU();"></i>
+                <span class="text-danger"></span>
+            </div>
+        </div>
+
+        <div class="form-group vcaptcha" >
+            <div class="input-group-prepend" style="justify-content: space-between; margin-bottom: 30px;background:#d3d3d3;" >
+                <img id="captchaImageAdmin" class="captchaalpha" src="/Account/OnGetCaptchaImage?1749554460277" alt="Captcha Image" />
+                <button type="button" id="playAdmin">🔊</button>
+                <input type="button" id="refreshAdmin" value="Reload">
+            </div>
+
+            <div class="input-group-append" title="Reresh Captcha" data-toggle="tooltip" data-placement="top" >
+                <input type="text" class="form-control" id="inputAdmin" placeholder="Enter CAPTCHA">
+            </div>
+        </div> 
+
+
+        <div class="form-group otpSection" style="display:none;">
+            <label class="control-label">Enter OTP</label>
+            <input type="text" id="TxtAdminOtpAdmin" maxlength="6" class="form-control" placeholder="One-Time Password" />
+        </div>
+
+        <div class="form-group"> 
+            <input type="hidden" id="f11" value="7061737323313233" />
+            <input type="hidden" id="f21" value="7061737323313233" />
+            <input type="submit" value="Login" class="btn btn-info LoginBtns" id="btnAdminLogin" />
+            <span style="float:right;font-size:small;"><a href="/userRegistration/Registration" rel="noopener noreferrer">New User? Register Here</a></span>
+        </div>
+
+    <input type="hidden" name="__ncforminfo" value="ctr7jSbuf3W_TUxtjCHuYXl0XRtmAIWaXbHLKIUxcolAP8DX5Nb4oTuNHxRQ0ZE8a6sOqh3JE3lQ2PAtlHO_rvqq-q63YwiWtKSTnlir5WY="/></form>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+
+ 
+
+<script>
+    $(document).ready(function () {
+
+        // Refresh Captcha Image
+        $('#refreshAdmin, #nav-profile-tab').click(() => {
+            $('#captchaImageAdmin').attr('src', '/Account/OnGetCaptchaImage?ts=' + new Date().getTime());
+        });
+
+        // Play Captcha Audio
+        $('#playAdmin').click(() => {
+            $.getJSON('/Account/OnGetCaptchaCode', function (data) {
+                if (data.code) {
+                    const textToSpeak = data.code.split('').join(' ');
+                    speechSynthesis.speak(new SpeechSynthesisUtterance(textToSpeak));
+                }
+            });
+        });
+
+        // Login Click Handler
+        $("#btnAdminLogin").click(function (e) {
+            e.preventDefault();
+
+            var UserName = $("#txtemailOrMobile").val().trim();
+            var Password = $("#TxtPass").val().trim();
+            var CaptchaCode = $("#inputAdmin").val().trim();
+
+            if (!UserName || !Password || (!CaptchaCode && $(".otpSection").is(":hidden"))) {
+                alert('All fields including CAPTCHA are required');
+                return;
+            }
+
+            // Encrypt password (if not already encrypted)
+            if (Password && !Password.startsWith('U2F')) {
+                var key = CryptoJS.enc.Utf8.parse($('#f11').val());
+                var iv = CryptoJS.enc.Utf8.parse($('#f21').val());
+                var encrypted = CryptoJS.AES.encrypt(CryptoJS.enc.Utf8.parse(Password), key, {
+                    keySize: 128 / 8,
+                    iv: iv,
+                    mode: CryptoJS.mode.CBC,
+                    padding: CryptoJS.pad.Pkcs7
+                });
+
+                Password = encrypted.toString();
+            }
+
+            // If OTP section is visible, verify OTP
+            if ($(".otpSection").is(":visible")) {
+                var otp = $("#TxtAdminOtpAdmin").val().trim();
+                if (!otp) {
+                    alert('OTP is required');
+                    return;
+                }
+
+                $.ajax({
+                    url: "/Account/VerifyOTP",
+                    type: "POST",
+                    data: { otp: otp },
+                    success: function (response) {
+                        if (response.success === false) {
+                            alert('Invalid or expired OTP');
+                        } else if (response.indexOf("/") !== -1) { 
+                            window.location.href = response;
+                        } else {
+                            alert(response);
+                        }
+                    },
+                    error: function (xhr, status, error) {
+                        alert("Error verifying OTP: " + error);
+                    }
+                });
+            } 
+            else {
+                $.ajax({
+                    url: "/Account/AdminLogin",
+                    type: "POST",
+                    data: {
+                        UserName: UserName,
+                        Password: Password,
+                        CaptchaCode: CaptchaCode
+                    },
+                    beforeSend: function () {
+                        $(".overlays").show();
+                    },
+                    success: function (response) {
+                        if (response === "OTP_SENT") {
+                            $(".otpSection").show();
+                            $(".vcaptcha").hide(); // ✅ Hide captcha section
+                            $("#txtemailOrMobile, #TxtPass").prop("disabled", true); // Lock login fields
+                            alert('OTP sent to registered email.');
+                        } else {
+                            alert(response);
+                        }
+                    },
+                    error: function (xhr, status, error) {
+                        alert("An error occurred: " + error);
+                    },
+                    complete: function () {
+                        $(".overlays").hide();
+                    }
+                });
+            }
+        });
+    });
+
+    // Toggle Password Show/Hide
+    function ShowPassU() {
+        var passField = $('#TxtPass');
+        var type = passField.attr('type') === 'password' ? 'text' : 'password';
+        passField.attr('type', type);
+    }
+</script>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+     
+<!-- jQuery first, then Popper.js, then Bootstrap JS -->
+<script src="/assets/js/owl.carousel.min.js?v=TgeBvdLLtdsE2jteBZ7so04yX6u4k77nRXtbq_W3wCk"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+<script src="/assets/js/bootstrap.min.js?v=mOZ97skENTSDdFU_pxaS4tj3SELSHvUOsVgacLl85Ks"></script>
+<script src="/assets/js/bootstrap-datepicker.min.js?v=wSn1lWvI6cOig4Bp6aP_UK16VAoHe0KTSyxdfJAvTvw"></script>
+<script src="/js/waypoints.min.js?v=Bps_8MDmwz4INo-UkGrknsdqse1XCBnHaBSM7RWxOL8"></script>
+<script src="/assets/js/jquery.counterup.min.js?v=MUWi7lNuo428slY_59rYZsorzv-Fkkngac8zIk9Dt80"></script>
+<script src="/assets/js/jquery.marquee.min.js?v=9-x5XWyg340Ag8QbGleu2aNQCJdEJjmgwkmZp0nu0Io"></script>
+<script src="/assets/js/lightgallery.min.js?v=i0FrdwHnQBDBGtZOzs-0NYQ2Lokz7Sym0xujBE5ZjB0"></script>
+<script src="/assets/js/custom.js?v=u16vJ1PqE5pHsUnYWc94_O37yVE_qIvzrq6qFVcyUVE"></script>
+<script src="/control/Home.js?v=1RcrFZo8BOdzGZRkcxPywY3v5ERgQNZy23j7uJaYO_Q"></script>
+    <script src="/js/datatables.min.js?v=WJfIn--Eb0jrl23Ou2qf-tDZ8xkNjM1WtOt5O63b2cQ"></script>
+
+   
+
+<script type="text/javascript">
+
+      setTimeout(function () {
+        var menuUl = document.querySelector("#Menus ul , #accordian ul");
+        if (menuUl) {
+            var homeLi = document.createElement("li");
+            homeLi.innerHTML = '<a class="active" href="https://ntpctender.ntpc.co.in/">Home</a>';
+            menuUl.insertBefore(homeLi, menuUl.firstChild);
+        }
+    }, 1000);
+
+
+        $(document).ready(function () {
+
+
+
+
+        $(document).on('click', 'a', function (event) {
+
+            const $link = $(this);
+            let url = $link.attr('href');
+
+            if (!url || url.trim() === "" || url.trim().toLowerCase() === "javascript:void(0);") {
+                return;
+            }
+
+            const targetDomain = window.location.origin;
+            const fullUrl = new URL(url, window.location.origin).href;
+
+            if (!fullUrl.startsWith(targetDomain)) {
+                event.preventDefault();
+                const userConfirmed = confirm("This is an external link. Do you want to continue?");
+                if (userConfirmed) {
+                    window.open(fullUrl, '_blank');
+                }
+            }
+        });
+
+        function formatBytes(bytes, decimals = 2) {
+            if (!bytes || isNaN(bytes)) return "Unknown size";
+            const sizes = ["Bytes", "KB", "MB", "GB", "TB"];
+            const i = Math.floor(Math.log(bytes) / Math.log(1024));
+            return (bytes / Math.pow(1024, i)).toFixed(decimals) + " " + sizes[i];
+        }
+
+        $('a[href$=".pdf"]').each(function () {
+            const $link = $(this);
+            const href = $link.attr('href');
+
+            // Skip if icon already exists
+            if (!$link.next().hasClass('fa-file-pdf-o')) {
+                const $icon = $('<i class="fa fa-file-pdf-o" style="font-size:20px;color:red; margin-left:5px;"></i>');
+                $link.after($icon);
+
+                const $sizeSpan = $('<span style="margin-left:5px; color:gray;">(loading...)</span>');
+                $icon.after($sizeSpan);
+
+                // Fetch file size using HEAD request
+                fetch(href, { method: 'HEAD' })
+                    .then(response => {
+                        const size = response.headers.get('content-length');
+                        if (size) {
+                            const readableSize = formatBytes(parseInt(size));
+                            $sizeSpan.text(`(${readableSize})`);
+                        } else {
+                            $sizeSpan.text('(size unknown)');
+                        }
+                    })
+                    .catch(() => {
+                        $sizeSpan.text('(error)');
+                    });
+            }
+        });
+
+        // Helper function to convert bytes to readable format
+        function formatBytes(bytes, decimals = 1) {
+            if (bytes === 0) return '0 Bytes';
+            const k = 1024;
+            const dm = decimals < 0 ? 0 : decimals;
+            const sizes = ['Bytes', 'KB', 'MB', 'GB'];
+            const i = Math.floor(Math.log(bytes) / Math.log(k));
+            return parseFloat((bytes / Math.pow(k, i)).toFixed(dm)) + ' ' + sizes[i];
+        }
+
+
+        var widgetId1;
+        var widgetId2;
+        var onloadCallback = function () {
+            widgetId1 = grecaptcha.render('AdminLogin', {
+                'sitekey': '6LfBHxIcAAAAAJE-hr5FSMI9WQZMJfIzT4FfywEp'
+            });
+            widgetId2 = grecaptcha.render(document.getElementById('UserLogin'), {
+                'sitekey': '6LfBHxIcAAAAAJE-hr5FSMI9WQZMJfIzT4FfywEp'
+            });
+        };
+        $(function () {
+            GetMenu();
+            GetTM();
+            GetBM();
+
+
+            var d = new Date();
+            var n = d.getFullYear();
+            $("#LastYear").html('').append(n);
+        })
+        $(document).on('click.bs.dropdown.data-api', '.keep-open', function (e) {
+            debugger;
+            e.stopPropagation();
+            if ($('.SiteSearch').hasClass('show')) {
+                console.log('has');
+            }
+            else {
+                console.log('has not');
+                $('.SiteSearch').addClass('show');
+            }
+        });
+
+        $("#search").on('click', function (e) {
+            $('#SiteSearch').toggleClass('show');
+        });
+
+        $('#btnsearchgloabal').on('click', function (e) {
+            let path = $('#ddlsearchtype').val();
+            let term = $('#searchTerm').val();
+            if (path != '' && term != '')
+                window.location.href = path + '?globalSearch=' + term;
+        });
+    });
+
+
+    var change = "true";
+    var fontSize = 90;
+    jQuery(document).ready(function () {
+        if (_getCookie("fontSize") != null) {
+            var fontSize = _getCookie("fontSize");
+        } else {
+            var fontSize = 100;
+        }
+        jQuery("html").css("font-size", fontSize + "%!important");
+
+    });
+    function _getCookie(name) {
+        var arg = name + "=";
+        var alen = arg.length;
+        var clen = document.cookie.length;
+        var i = 0;
+        while (i < clen) {
+            var j = i + alen;
+            if (document.cookie.substring(i, j) == arg) {
+                return _getCookieVal(j);
+            }
+            i = document.cookie.indexOf(" ", i) + 1;
+            if (i == 0) break;
+        }
+        return null;
+    }
+    function _deleteCookie(name, path, domain) {
+        if (_getCookie(name)) {
+            document.cookie = name + "=" +
+                ((path) ? "; path=" + path : "") +
+                ((domain) ? "; domain=" + domain : "") +
+                "; expires=Thu, 01-Jan-70 00:00:01 GMT";
+        }
+    }
+    function _setCookie(name, value, expires, path, domain, secure) {
+        var vurl = true;
+        if (path != '' && path != undefined) {
+            vurl = validUrl(path);
+        }
+        if (jQuery.type(name) == "string" && vurl) {
+            document.cookie = name + "=" + escape(value) +
+                ((expires) ? "; expires=" + expires.toGMTString() : "") +
+                ((path) ? "; path=" + path : "") +
+                ((domain) ? "; domain=" + domain : "") +
+                ((secure) ? "; secure" : "");
+        }
+    }
+    function _getCookieVal(offset) {
+        var endstr = document.cookie.indexOf(";", offset);
+        if (endstr == -1) { endstr = document.cookie.length; }
+        return unescape(document.cookie.substring(offset, endstr));
+    }
+    function set_font_size(fontType) {
+        if (fontType == "increase") {
+            if (fontSize <= 112) {
+                fontSize = parseInt(fontSize) + 12.5;
+            }
+        } else if (fontType == "decrease") {
+            if (fontSize >= 68) {
+                fontSize = parseInt(fontSize) - 12.5;
+            }
+        } else {
+            fontSize = 90;
+        }
+        _setCookie("fontSize", fontSize);
+        jQuery("html").css("font-size", fontSize + "%!important");
+    }
+    var manual_or_random = "manual";
+    var randomsetting = "3 days";
+    function getCookie(Name) {
+        var re = new RegExp(Name + "=[^;]+", "i");
+        if (document.cookie.match(re))
+            return document.cookie.match(re)[0].split("=")[1];
+        return null;
+    }
+    function setCookie(name, value, days) {
+        var expireDate = new Date();
+        var expstring = (typeof days != "undefined") ? expireDate.setDate(expireDate.getDate() + parseInt(days)) : expireDate.setDate(expireDate.getDate() - 5);
+        document.cookie = name + "=" + value + "; expires=" + expireDate.toGMTString() + "; path=/";
+    }
+    function deleteCookie(name) {
+        setCookie(name, "moot");
+    }
+    function setStylesheet(title, randomize) {
+        var i, cacheobj, altsheets = [""];
+        if (setStylesheet.chosen)
+            try {
+                document.getElementsByTagName('head')[0].removeChild(setStylesheet.chosen);
+            } catch (e) { }
+        for (i = 0; (cacheobj = document.getElementsByTagName("link")[i]); i++) {
+            if (cacheobj.getAttribute("rel").toLowerCase() == "alternate stylesheet" && cacheobj.getAttribute("title")) {
+                cacheobj.disabled = true;
+                altsheets.push(cacheobj);
+                if (cacheobj.getAttribute("title") == title) {
+                    cacheobj.disabled = false;
+                    setStylesheet.chosen = document.createElement('link');
+                    setStylesheet.chosen.rel = 'stylesheet';
+                    setStylesheet.chosen.type = 'text/css';
+                    if (cacheobj.media)
+                        setStylesheet.chosen.media = cacheobj.media;
+                    setStylesheet.chosen.href = cacheobj.href;
+                    document.getElementsByTagName('head')[0].appendChild(setStylesheet.chosen);
+                }
+            }
+        }
+        if (typeof randomize != "undefined") {
+            var randomnumber = Math.floor(Math.random() * altsheets.length);
+            altsheets[randomnumber].disabled = false;
+        }
+        return (typeof randomize != "undefined" && altsheets[randomnumber] != "") ? altsheets[randomnumber].getAttribute("title") : "";
+    }
+    function chooseStyle(styletitle, days) {
+        if (document.getElementById) {
+            setStylesheet(styletitle);
+            setCookie("mysheet", styletitle, days);
+        }
+    }
+    function indicateSelected(element) {
+        if (selectedtitle != null && (element.type == undefined || element.type == "select-one")) {
+            var element = (element.type == "select-one") ? element.options : element;
+            for (var i = 0; i < element.length; i++) {
+                if (element[i].value == selectedtitle) {
+                    if (element[i].tagName == "OPTION")
+                        element[i].selected = true;
+                    else
+                        element[i].checked = true;
+                    break;
+                }
+            }
+        }
+    }
+    if (manual_or_random == "manual") {
+        var selectedtitle = getCookie("mysheet");
+        if (document.getElementById && selectedtitle != null)
+            setStylesheet(selectedtitle);
+    } else if (manual_or_random == "random") {
+        if (randomsetting == "eachtime")
+            setStylesheet("", "random");
+        else if (randomsetting == "sessiononly") {
+            if (getCookie("mysheet_s") == null)
+                document.cookie = "mysheet_s=" + setStylesheet("", "random") + "; path=/";
+            else
+                setStylesheet(getCookie("mysheet_s"));
+        } else if (randomsetting.search(/^[1-9]+ days/i) != -1) {
+            if (getCookie("mysheet_r") == null || parseInt(getCookie("mysheet_r_days")) != parseInt(randomsetting)) {
+                setCookie("mysheet_r", setStylesheet("", "random"), parseInt(randomsetting));
+                setCookie("mysheet_r_days", randomsetting, parseInt(randomsetting));
+            } else
+                setStylesheet(getCookie("mysheet_r"));
+        }
+    }
+    var savedTheme = localStorage.getItem("theme");
+    if (savedTheme) {
+        $("body").addClass(savedTheme);
+        toggleDarkCSS(savedTheme);
+    } else {
+        savedTheme = 'light-color';
+        $("body").addClass(savedTheme);
+        toggleDarkCSS(savedTheme);
+    }
+
+    $(".color-opt li").click(function () {
+        var newThemeClass = $(this).attr("class");
+        var body = $("body");
+        body.removeClass("light-color dark-color darkgray-color lightgray-color");
+        body.addClass(newThemeClass);
+        localStorage.setItem("theme", newThemeClass);
+        toggleDarkCSS(newThemeClass);
+    });
+    function toggleDarkCSS(e) {
+        const t = Array.from(document.querySelectorAll("link")).find((e => e.href.includes("/assets/css/change.css")));
+        if ("light-color" === e)
+            t && (t.disabled = !0);
+        else if (["dark-color", "darkgray-color", "lightgray-color"].includes(e))
+            if (t)
+                t.disabled = !1;
+            else {
+                const e = document.createElement("link");
+                e.rel = "stylesheet",
+                    e.href = "/assets/css/change.css",
+                    document.head.appendChild(e)
+            }
+    }
+    document.addEventListener("DOMContentLoaded", function () {
+        const elements = document.querySelectorAll(".txtWidth");
+        const body = document.body;
+        // Check localStorage and apply/remove class accordingly
+        if (localStorage.getItem("textBodyAdded") === "true") {
+            body.classList.add("textBody");
+        }
+        elements.forEach(element => {
+            element.addEventListener("click", function () {
+                const isAdded = body.classList.toggle("textBody");
+                localStorage.setItem("textBodyAdded", isAdded ? "true" : "false");
+            });
+        });
+    });
+
+
+    var pageBody = document.body;
+    var toggleButton = document.getElementById("text-width");
+    var toggleClass = "textWidth";
+    if (localStorage.getItem("textWidthEnabled") === "true") {
+        pageBody.classList.add(toggleClass);
+    }
+    toggleButton.addEventListener("click", function () {
+        pageBody.classList.toggle(toggleClass);
+        localStorage.setItem("textWidthEnabled", pageBody.classList.contains(toggleClass));
+    });
+
+
+</script>
+
+<script type="text/javascript" src="/bni_1896b1697d8ca9f980069c2600d67e25.js"></script> <script language="JavaScript" type="text/javascript">var _0x5aae=["cookie","x-bni-fpc=","; expires=Thu, 01 Jan 2037 00:00:00 UTC; path=/;","x-bni-rncf=1755155237337; expires=Thu, 01 Jan 2037 00:00:00 UTC; path=/;","get"];function fiprn(){( new fiprn_v2)[_0x5aae[4]](function(_0x6130x2,_0x6130x3){document[_0x5aae[0]]= _0x5aae[1]+ _0x6130x2+ _0x5aae[2],document[_0x5aae[0]]= _0x5aae[3]})}</script><script>fiprn();</script></body>
+
+</html>  
